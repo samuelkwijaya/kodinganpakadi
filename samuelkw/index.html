@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+           <title>Testing Web CieSeS</title>
+           <!--external CSS, with .css-->
+           <link rel="stylesheet" type="text/css" href="style.css">
+           <!--internal CSS-->
+           <style>
+            /* selector pakai class */
+            .kanan {
+                text-align: right;
+                color: rgb(255, 255, 255);
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                background-color:rgb(43, 43, 43)
+            }
+            /* selector pakai id */
+            #para1 {
+                text-align: center;
+                font: italic 25px Helvetica;
+                color: rgb(124, 205, 236);
+            }
+            h1 {
+                font-family: Helvetica;
+                background-color: rgb(80, 196, 70)
+            }
+            div.gallery {
+                margin: 5px;
+                border: 1px solid #ccc;
+                float: left;
+                width: 180px;
+            }
+            div.gallery:hover {
+                border: 1px solid #777;
+            }
+            div.gallery img {
+                width: 100%;
+                height: auto;
+            }
+            div.desc {
+                padding: 15px;
+                text-align: center;
+            }
+            p{
+                font-family: 'Akira Expanded';
+            }
+           </style>
+        </head>
+    <body>
+        <h1 class="kanan">Testing H1</h1>
+        <p style="color: red">Halo Dunia Tifu Tifu</p>
+        <p>Style ini diatur pake CSS.</p>
+        <p id="para1">Lorem ipsum kalo ngeliat ini berarti lu ganteng
+            dummy test dummy lorem ipsum dolor sit amet
+            test dummy dummy lu keren banget bang
+        </p>
+        <br>
+        <div class="gallery"
+            <a target="_blank" href="gambar/tung tung sahur.jpg">
+                <img src="gambar/tung tung sahur.jpg" alt="Tung Tung Sahur" width="600" height="400">
+            </a>
+            <div class="desc">Muka Pak Adi</div>
+        </div>
+        <div class="gallery"
+            <a target="_blank" href="gambar/merchbrainrot.jpg">
+                <img src="gambar/merchbrainrot.jpg" alt="Merch Tung and Tralala" width="600" height="400">
+            </a>
+            <div class="desc">Brainrot banget jink</div>
+        </div>
+    </body>
+    </html>
